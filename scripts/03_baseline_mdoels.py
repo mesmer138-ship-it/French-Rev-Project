@@ -1,7 +1,7 @@
 # Baseline models on date and social class only (no charge text).
-# 1. Plain logistic regression 2. Decision Tree (depth 4)
+# 1. Plain logistic regression 2. deision tree (depth 4)
 # Both are scored with 5-fold cross validation grouped by cluster_id, then once on the held-out test set.
-# Expected: logistic regression CV AUC 0.612, test AUC 0.582; decision tree CV AUC 0.790, test AUC 0.796.
+# Expected: logistic regression test AUC 0.582; decision tree test AUC 0.796.
 
 import numpy as np
 import pandas as pd
