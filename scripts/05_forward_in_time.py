@@ -3,9 +3,9 @@
 # A random split lets the model learn "what happened around this date" from neighbours on both sides;
 # this split removes that. Three feature sets per model: all features, text only, text + class.
 # Expected AUC (all/text only/ text + class):
-# engineered logistic 0.749 / 0.650 / 0.748
-# XGBoost Optuna      0.719 / 0.695 / 0.719
-# random forest       0.681 / 0.691 / 0.698
+# engineered logistic 0.749 / 0.712 / 0.748
+# XGBoost Optuna      0.717 / 0.695 / 0.722
+# random forest       0.684 / 0.693 / 0.708
 
 import pandas as pd
 import optuna
