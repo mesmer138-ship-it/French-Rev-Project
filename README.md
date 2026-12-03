@@ -34,7 +34,7 @@ The three strongest model families are within about 0.015 test AUC of each other
 |---|---|---|---|
 | Engineered logistic regression | 0.749 | 0.712 | 0.748 |
 | XGBoost (Optuna) | 0.717 | 0.695 | 0.722 |
-| Random forest | 0.693 | 0.691 | 0.703 |
+| Random forest(grid-searched) | 0.684 | 0.693 | 0.708 |
 
 - Date and class do most of the work on a random split, and the charge text lifts the score from about 0.81 to 0.86.
 - On later trials the date stops helping, and the score comes almost entirely from the charge text and class.
