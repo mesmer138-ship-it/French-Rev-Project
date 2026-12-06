@@ -34,7 +34,7 @@ The three strongest model families are within about 0.015 test AUC of each other
 |---|---|---|---|
 | Engineered logistic regression | 0.749 | 0.712 | 0.748 |
 | XGBoost (Optuna) | 0.717 | 0.695 | 0.722 |
-| Random forest(grid-searched) | 0.684 | 0.693 | 0.708 |
+| Random forest (grid-searched) | 0.684 | 0.693 | 0.708 |
 
 - Date and class do most of the work on a random split, and the charge text lifts the score from about 0.81 to 0.86.
 - On later trials the date stops helping, and the score comes almost entirely from the charge text and class.
@@ -63,7 +63,8 @@ Near-duplicate charges shared by co-defendants can leak across a split, so split
 ## Repository layout
 
 ```
-notebooks/     embeddings and deduplication, model comparison, final model and SHAP
+scripts/       embeddings and deduplication, model comparison, final model and SHAP
+data/          train/val and test CSVs, fitted PCA, saved model
 extraction/    Gemini extraction pipeline
 cps/           parser for the Recueil des actes du Comité de salut public
 docs/          the website (GitHub Pages)
