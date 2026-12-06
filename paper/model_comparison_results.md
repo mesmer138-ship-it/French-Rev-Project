@@ -8,7 +8,9 @@ The three strongest model families sit within 0.015 test AUC of each other (0.85
 | --- | --- | --- | --- | --- | --- | --- |
 | Plain logistic | none (default C) | C = 1 | 0.770 ± 0.039 | 0.711 | 0.764 ± 0.028 | 0.670 |
 | Engineered logistic | knots × C grid (7 × 5 = 35 combinations); grouped 5-fold CV | 40 knots, default C = 1 (C = 10 scores 0.001 higher in CV, within the fold noise; CV is flat beyond about 20 to 30 knots; 15 knots at C = 1: CV 0.863) | 0.870 ± 0.026 | 0.860 | 0.869 ± 0.020 | 0.789 |
+| Decision tree, default | none | unlimited depth, class\_weight balanced; train AUC 0.9999 | 0.688 ± 0.025 | 0.712 | 0.694 ± 0.032 | 0.728 |
 | Decision tree, depth 4 | depth 2 to 8 by grouped 5-fold CV (manual loop) | depth 4, class\_weight balanced; train AUC 0.836 | 0.777 ± 0.026 | 0.798 | 0.794 ± 0.032 | 0.712 |
+| Random forest, default | none | library defaults, class\_weight balanced | 0.865 | 0.860 | 0.863 ± 0.014 | 0.781 |
 | Random forest, grid-searched | 36-combination grid | max\_depth 16, min\_samples\_leaf 5, max\_features 0.3 (100 trees, class\_weight balanced) | 0.869 ± 0.021 (best of 36, slightly optimistic) | 0.868 | 0.863 ± 0.016 | 0.802 |
 | XGBoost, default | none | library defaults | 0.860 ± 0.026 | 0.857 | 0.862 ± 0.016 | 0.799 |
 | XGBoost, Optuna | 50 trials | saved study's best settings (scale\_pos\_weight 0.772), 98 trees | 0.878 (best of 50 trials, slightly optimistic) | 0.871 | 0.870 ± 0.018 | 0.799 |
