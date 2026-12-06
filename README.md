@@ -1,5 +1,4 @@
 # Thermidor: Predicting Execution Outcomes at the Paris Revolutionary Tribunal
-
 A model that scores how closely a charge, a date and a social class resemble cases that ended in execution at the Paris Revolutionary Tribunal (1792-1795), plus a pipeline that extracts accusations from parliamentary archives and scores them.
 
 **Live site:** https://mesmer138-ship-it.github.io/French-Rev-Project/
@@ -66,7 +65,7 @@ Near-duplicate charges shared by co-defendants can leak across a split, so split
 scripts/       embeddings and deduplication, model comparison, final model and SHAP
 data/          train/val and test CSVs, fitted PCA, saved model
 extraction/    Gemini extraction pipeline
-cps/           parser for the Recueil des actes du Comité de salut public
+cps/           parser for the Recueil des actes du Comité de salut public (Committee of Public Safety documents
 docs/          the website (GitHub Pages)
 paper/         the write-up
 ```
