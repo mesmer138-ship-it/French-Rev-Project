@@ -1,7 +1,7 @@
 """
 Accusation extraction pipeline for the Recueil des actes du Comité de salut public.
 
-Input:  the *.dated.jsonl files made by clean_cps.py + cps_dates.py
+Input:  the *.dated.jsonl files made by cps_parser.py + cps_dates.py
         (one paragraph per line, each with its own tome, view (page) and date)
 
 Output: accepted / rejected / verified / recovered results and condensed charges,
@@ -42,7 +42,7 @@ OVERLAP_PARAS = 2
 STAGE2_BATCH = 30
 VOTES = 3
 PCA_PATH = Path('/content/mydrive/MyDrive/fitted_pca.joblib')
-CLF_PATH = Path('/content/mydrive/MyDrive/final_clf_pca.joblib')
+CLF_PATH = Path('/content/mydrive/MyDrive/final_lr_pca.joblib')
 EMBED_MODEL = 'dangvantuan/sentence-camembert-large'
 REVOLUTIONARY_EPOCH = "1792-09-22"
 MODEL = 'models/gemini-3.6-flash'
