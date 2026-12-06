@@ -1,7 +1,7 @@
 # Random forest: grid search with 5-fold cross validation grouped by cluster_id,
 # then one look at the held-out test set.
-# Expected: best settings max_depth 16, max_features 0.3, min_samples_leaf 1; 
-# CV AUC 0.870 (std 0.008), test AUC 0.862
+# Expected: best settings max_depth 16, max_features 0.3, min_samples_leaf 5;
+# CV AUC 0.869 (std 0.021), test AUC 0.868, test accuracy 0.802.
 
 import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
