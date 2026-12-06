@@ -4,8 +4,7 @@ A model that scores how closely a charge, a date and a social class resemble cas
 **Live site:** https://mesmer138-ship-it.github.io/French-Rev-Project/
 **Write-up:** [`paper/`](paper/)
 
-The score describes outcome patterns in the historical record. It is not a calibrated probability, and it is not a measure of guilt.
-
+The score describes outcome patterns in the historical record. 
 ## Results
 
 All scores are ROC AUC. Test scores are on the 736 held-out trials (seed-42 split by cluster); CV is grouped 5-fold on the training data.
