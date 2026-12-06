@@ -74,6 +74,7 @@ paper/         the write-up
 ## Reproducing
 
 ```
+Run the scripts from the repository root, since they read from 'data'/
 pip install -r requirements.txt
 ```
 
