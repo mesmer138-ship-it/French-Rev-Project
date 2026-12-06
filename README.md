@@ -85,6 +85,3 @@ The saved models are only guaranteed to load under the library versions pinned i
 - The model does worse on periods it has not seen (0.75 forward in time against 0.86 on a random split).
 - Scores reflect a political tribunal's records, not guilt.
 
-## AI assistance
-
-I used Claude as an assistant for code, explanations and drafting the write-up. I made the project decisions and ran every analysis myself, and the reported numbers come from those runs.
