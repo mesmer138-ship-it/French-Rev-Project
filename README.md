@@ -56,7 +56,7 @@ Near-duplicate charges shared by co-defendants can leak across a split, so split
 3. **Reduce** to 50 PCA components.
 4. **Score** with logistic regression on a spline of the trial date, the PCA components and one-hot social class.
 5. **Explain** each score with SHAP waterfalls grouped into charge text, date and class.
-6. **Showcase:** accusations extracted from the Recueil des actes du Comité de salut public, the Parliamentary archives and *Le Moniteur* are condensed into French charges and scored for five historical figures.
+6. **Showcase:** accusations extracted from the Recueil des actes du Comité de salut public, and *Le Moniteur* are condensed into French charges and scored for five historical figures.
 
 ## Repository layout
 
