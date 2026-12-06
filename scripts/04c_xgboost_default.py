@@ -1,7 +1,6 @@
-# XGBoost with default settings (plus class weighting) and no tuning.
+# XGBoost with default settings and no tuning.
 # 5-fold cross validation grouped by cluster_id, then once on the held-out test set.
-# scale_pos_weight = non-executed rows / executed rows, XGBoost's way of balancing the classes.
-# Expected: CV AUC 0.878, test AUC 0.857
+# Expected: CV AUC 0.860 (std 0.026), test AUC 0.857, test accuracy 0.799.
 
 import numpy as np
 import pandas as pd
@@ -19,7 +18,7 @@ X_train, y_train = tv[ALL], tv['target']
 X_test, y_test = te[ALL], te['target']
 
 spw = (y_train == 0).sum() / (y_train == 1).sum()
-model = xgb.XGBClassifier(random_state=42, scale_pos_weight=spw)
+model = xgb.XGBClassifier(random_state=42)
 
 cv = list(GroupKFold(n_splits=5).split(X_train, y_train, tv['cluster_id']))
 fold_aucs = []
