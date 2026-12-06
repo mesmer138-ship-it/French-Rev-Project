@@ -65,7 +65,7 @@ Near-duplicate charges shared by co-defendants can leak across a split, so split
 scripts/       embeddings and deduplication, model comparison, final model and SHAP
 data/          train/val and test CSVs, fitted PCA, saved model
 extraction/    Gemini extraction pipeline
-cps/           parser for the Recueil des actes du Comité de salut public (Committee of Public Safety documents
+cps/           parser for the Recueil des actes du Comité de salut public (Committee of Public Safety parser)
 docs/          the website (GitHub Pages)
 paper/         the write-up
 ```
