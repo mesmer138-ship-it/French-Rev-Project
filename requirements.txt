@@ -8,6 +8,4 @@ sentence-transformers==5.7.0
 transformers==5.18.0
 torch==2.11.0
 shap==0.52.0
-umap-learn==0.5.12
-hdbscan==0.8.44
 matplotlib==3.10.0
