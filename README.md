@@ -12,11 +12,11 @@ All scores are ROC AUC. Test scores are on the 736 held-out trials (seed-42 spli
 
 | Model | CV AUC | Test AUC |
 |---|---|---|
-| Plain logistic regression | 0.774 ± 0.016 | 0.711 |
-| Engineered logistic regression (40-knot date spline, C = 1) | 0.873 ± 0.013 | 0.860 |
-| Decision tree (depth 4) | 0.793 ± 0.021 | 0.798 |
-| Random forest (grid-searched) | 0.870 ± 0.008 | 0.862 |
-| XGBoost (default) | 0.878 | 0.857 |
+| Plain logistic regression | 0.770 ± 0.039 | 0.711 |
+| Engineered logistic regression (40-knot date spline, C = 1) | 0.870 ± 0.026 | 0.860 |
+| Decision tree (depth 4) | 0.777 ± 0.026 | 0.798 |
+| Random forest (grid-searched) | 0.869 ± 0.021 | 0.868 |
+| XGBoost (default) | 0.860 ± 0.026 | 0.857 |
 | XGBoost (Optuna, 50 trials) | 0.878 | 0.871 |
 
 The three strongest model families are within about 0.015 test AUC of each other, and split-to-split noise is about 0.015, so the gaps between them are small. I chose the engineered logistic regression on cross-validation performance and simplicity, not on its test score.
