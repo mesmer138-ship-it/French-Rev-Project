@@ -39,6 +39,12 @@ The three strongest model families are within about 0.015 test AUC of each other
 - Full tables, tuning details and caveats are in the write-up in [`paper/`](paper/).
 
 ## Data
+How the data was built: the charge table (data/wallon_archives.csv) comes from the scanned
+pages of Henri Wallon's Histoire du tribunal révolutionnaire. The page images were
+downloaded and sent to Gemini to extract each person's entry. This was done in a
+notebook, not in the scripts here. A later notebook step looked up the volume and page
+number for records that were missing them. The scripts in this repo start from the
+resulting table.
 
 | Step | Count |
 |---|---|
