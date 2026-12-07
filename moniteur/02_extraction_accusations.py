@@ -2,7 +2,7 @@
 Accusation extraction pipeline for Le Moniteur universel.
 
 Input:  the cleaned Moniteur issues made by 01_clean_html.py
-        (one .txt file per issue, named YYYY-MM-DD.txt = the publication date).
+        (one .txt file per issue, named YYYY-MM-DD.txt = the publication date).not included in repo
         Each issue is cut into pieces of about PIECE_CHARS characters, ending on
         a sentence; each piece keeps the issue date.
 
