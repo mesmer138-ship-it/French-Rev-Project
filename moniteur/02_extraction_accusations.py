@@ -33,19 +33,20 @@ from collections import defaultdict
 import difflib, json, re, unicodedata
 
 # -------------- settings ------------------
-DATA_DIR = Path('/content/mydrive/MyDrive/moniteur_clean')   # folder with YYYY-MM-DD.txt issues
+DRIVE = 'data'
+DATA_DIR = Path('moniteur_clean') # folder with YYYY-MM-DD.txt issues, not in repo
 PIECE_CHARS = 1500     # each issue is cut into pieces of about this many characters
 #Insert date range (issue dates)
 DATE_FROM = "1793-03-25"
 DATE_TO = "1794-04-12"
-OUTPUT_DIR = Path('/content/mydrive/MyDrive/results')
-CHARGE_TEMPLATES = Path('/content/mydrive/MyDrive/cleaned_charges.txt')
+OUTPUT_DIR = Path('results')
+CHARGE_TEMPLATES = Path(f'{DRIVE}/cleaned_charges.txt')
 CHUNK_SIZE = 8000
 OVERLAP_PARAS = 2
 STAGE2_BATCH = 30
 VOTES = 3
-PCA_PATH = Path('/content/mydrive/MyDrive/fitted_pca.joblib')
-CLF_PATH = Path('/content/mydrive/MyDrive/final_lr_pca.joblib')
+PCA_PATH = Path(f'{DRIVE}/fitted_pca.joblib')
+CLF_PATH = Path(f'{DRIVE}/final_lr_pca.joblib')
 EMBED_MODEL = 'dangvantuan/sentence-camembert-large'
 REVOLUTIONARY_EPOCH = "1792-09-22"
 MODEL = 'models/gemini-3.6-flash'
