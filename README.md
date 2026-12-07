@@ -73,7 +73,7 @@ extraction/    Gemini extraction pipeline
 cps/           parser for the Recueil des actes du Comité de salut public (Committee of Public Safety parser)
 docs/          the website (GitHub Pages)
 paper/         the write-up
-moniteur/      cleaning and extraction of Le Moniteur page
+moniteur/      cleaning and extraction of Le Moniteur pages 
 ```
 ## Running the code
 
