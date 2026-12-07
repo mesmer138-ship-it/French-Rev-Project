@@ -1,6 +1,6 @@
 # Model comparison results
 
-Note: the main results table and forward-in-time results are reproduced by the scripts in scripts/; the multi-seed, TF-IDF and some feature-ablation numbers were run in earlier notebooks and are reported as originally run.
+The main results table and forward-in-time results are reproduced by the scripts in scripts/; the multi-seed, TF-IDF and some feature-ablation numbers were run in earlier notebooks and are reported as originally run.
 
 ## Main comparison (all features, seed-42 split)
 
