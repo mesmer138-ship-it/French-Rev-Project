@@ -75,6 +75,15 @@ docs/          the website (GitHub Pages)
 paper/         the write-up
 moniteur/      cleaning and extraction of Le Moniteur page
 ```
+## Running the code
+
+Developed and tested on Python 3.13 (Google Colab); Python 3.10 or newer is required.
+Install the packages with `pip install -r requirements.txt` (the extraction scripts also
+need `requirements-extraction.txt`), and run the scripts from the top folder of the repo,
+for example `python scripts/03_baseline_models.py`.
+
+In a fresh Colab session, run `!pip install -U protobuf sentencepiece` and restart the
+session before loading the CamemBERT model.
 
 ## Reproducing
 
